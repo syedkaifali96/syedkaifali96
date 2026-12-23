@@ -16,6 +16,12 @@ I’m **Syed Kaif Ali**, a student developer based in **Karachi, Pakistan**, foc
 
 I also explore **mobile prototypes and AI integrations**. I use AI tools to assist implementation, then review the code and test layouts, navigation and key interactions.
 
+
+## Services
+
+- **Web Development:** Modern, responsive websites and landing pages tailored to business goals.
+- **AI SEO, AEO & GEO Optimization:** Optimize your website to appear in Google, ChatGPT, and Gemini answers through AI visibility audits, structured data (Schema), entity SEO, and answer-ready content.
+- 
 <p>
   <img src="./assets/toolbox.svg" width="100%" alt="Skills and tools for full-stack web development, mobile prototypes, AI integration and file processing" />
 </p>
