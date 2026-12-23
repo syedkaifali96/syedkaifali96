@@ -16,8 +16,21 @@ I’m **Syed Kaif Ali**, a student developer based in **Karachi, Pakistan**, foc
 
 ## Services
 
-- **Web Development:** Modern, responsive websites and landing pages tailored to business goals.
-- **AI SEO, AEO & GEO Optimization:** Optimize your website to appear in Google, ChatGPT, and Gemini answers through AI visibility audits, structured data (Schema), entity SEO, and answer-ready content.
+- **Web Development:** Responsive websites and landing pages shaped around project goals, with clear layouts and navigation.
+- **Backend APIs & SQL:** API and database work for web projects, including data flows and core features.
+- **UI/UX Improvements:** Practical interface and usability refinements for existing or new project screens.
+- **Mobile Prototypes:** Early mobile app concepts and interactive prototypes to explore a product idea.
+- **AI Integrations:** Add AI-assisted features and file-processing workflows to web projects.
+- **SEO, AEO & GEO:** Improve search and AI answer visibility with on-page SEO, structured data, entity-focused content and clear answer-ready pages.
+
+## Skills
+
+- **Full-Stack Web:** Responsive front-end interfaces and backend web development.
+- **APIs & Databases:** Backend API development and SQL database fundamentals.
+- **Mobile:** Mobile app prototyping and interface flows.
+- **AI & File Processing:** AI integrations and file-processing features in project workflows.
+- **Search Visibility:** SEO, AEO, GEO, on-page content improvements, structured data and entity-focused content.
+- **Project Workflow:** AI-assisted implementation, code review, and checks for layout, navigation and key interactions.
 
 <p>
   <img src="./assets/toolbox.svg" width="100%" alt="Skills and tools for full-stack web development, mobile prototypes, AI integration and file processing" />
